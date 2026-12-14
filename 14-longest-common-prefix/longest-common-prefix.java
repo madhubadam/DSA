@@ -3,7 +3,7 @@ class Solution {
         if (strs == null || strs.length == 0) {
             return "";
         }
-
+//adding problem to github
         String first = strs[0];
 
         for (int i = 0; i < first.length(); i++) {
